@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <declare-styleable name="HyperSwitch">
+        <attr name="hyperTitle" format="string" />
+        <attr name="hyperDescription" format="string" />
+        <attr name="hyperChecked" format="boolean" />
+    </declare-styleable>
+</resources>
